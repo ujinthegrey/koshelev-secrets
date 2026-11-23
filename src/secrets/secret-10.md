@@ -3,8 +3,8 @@ layout: base.njk
 title: Кекс кофейный
 permalink: /coffee-cake/
 tags:
-  - кекс
   - десерт
+  - кекс
 ---
 
 # Кекс кофейный
